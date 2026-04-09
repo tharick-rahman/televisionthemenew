@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact NextGen TV">
+    <title>Contact | NextGen TV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="global-loader" class="loader-overlay hidden">
+        <div class="loader-content"><div class="ring-loader"></div><div class="neon-text loading-text">STACKLY</div></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo glow-text">NEXT<span class="text-accent">GEN</span></a>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                   <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="shows.html" class="nav-link">Shows</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+             
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline nav-btn">Log In</a>
+                <a href="signup.html" class="btn btn-primary nav-btn">Sign Up</a>
+              
+            </div>
+        </div>
+    </nav>
+
+    <main id="app-content">
+        <section class="page-view active-view">
+            <!-- 1. Hero -->
+            <header class="page-hero" style="background: linear-gradient(rgba(11,14,20,0.8), rgba(11,14,20,1)), url('assets/images/onre.webp') center/cover; padding: 10rem 5% 5rem;">
+                <h1 class="neon-text glow-text" style="font-size: 3.5rem;">Contact Us</h1>
+                <p>We're here to help you experience the best of NextGen.</p>
+            </header>
+
+            <!-- 2. Primary Contact Form & Info -->
+            <section class="section-padding">
+                <div class="container flex-row reveal">
+                    <div class="contact-info">
+                        <h2 class="section-title">Get In Touch</h2>
+                        <p style="margin-bottom:20px;">Whether you're a viewer needing assistance or a studio looking to partner.</p>
+                        <ul class="info-list" style="list-style:none; padding:0;">
+                            <li style="margin-bottom:15px;">
+                                <div class="icon-neon" style="display:inline-block; font-size:1.5rem; vertical-align:middle; width:40px;">&#x2709;&#xFE0F;</div>
+                                <strong>Email:</strong> support@stackly.com
+                            </li>
+                            <li style="margin-bottom:15px;">
+                                <div class="icon-neon" style="display:inline-block; font-size:1.5rem; vertical-align:middle; width:40px;">&#x1F4DE;</div>
+                                <strong>Phone:</strong> 1-800-STACKLY
+                            </li>
+                            <li style="margin-bottom:15px;">
+                                <div class="icon-neon" style="display:inline-block; font-size:1.5rem; vertical-align:middle; width:40px;">&#x1F3E2;</div>
+                                <strong>HQ HQ:</strong> 101 tamilnadu, bangolre, CA
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="contact-form-container glass-card" style="flex:1; min-width:300px;">
+                        <form id="contact-form">
+                            <div class="form-group"><label>Name</label><input type="text" id="contact-name" required></div>
+                            <div class="form-group"><label>Email</label><input type="email" id="contact-email" required></div>
+                            <div class="form-group"><label>Message</label><textarea id="contact-msg" rows="5" required></textarea></div>
+                            <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Global Offices Map Mockup -->
+            <section class="section-padding bg-darker">
+                <div class="container text-center reveal">
+                    <h2 class="section-title">Global Offices</h2>
+                    <p style="max-width: 600px; margin: 0 auto 2rem;">NextGen TV operates across 4 major continents to ensure localized support.</p>
+                    <div class="map-mockup glass-card" style="height: 400px; background: url('assets/images/twoo.webp') center/cover; position:relative;">
+                        <div style="position:absolute; inset:0; background:rgba(0,0,0,0.6); display:flex; align-items:center; justify-content:center;">
+                            <h3 class="neon-text glow-text" style="font-size:2rem;">Interactive Map Interface</h3>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Support Live Chat Promotion -->
+            <section class="section-padding">
+                <div class="container flex-row reveal align-center">
+                    <div class="glass-card text-center" style="flex:1;">
+                        <div class="icon-neon" style="font-size:4rem;">&#x1F4AC;</div>
+                        <h3 class="mt-4 text-accent">Need Immediate Help?</h3>
+                        <p>Our 24/7 AI-assisted human proxy chat is ready.</p>
+                       <a href="404.html" class="btn btn-outline mt-4">Start Live Chat</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. PR & Media Inquiries -->
+            <section class="section-padding bg-darker">
+                <div class="container reveal">
+                    <h2 class="section-title text-center">Press & Media Inquiries</h2>
+                    <div class="grid feature-grid mt-4">
+                        <div class="glass-card">
+                            <h3>Media Assets</h3>
+                            <p>Download official NextGen TV logos, executive headshots, and UI mockups.</p>
+                            <a href="404.html" class="text-accent">Download Press Kit &rarr;</a>
+                        </div>
+                        <div class="glass-card">
+                            <h3>PR Contact</h3>
+                            <p>For journalists, analysts, and bloggers.</p>
+                            <p class="text-accent mt-2">pr@stackly.com</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Investor Relations Contact -->
+            <section class="section-padding">
+                <div class="container text-center reveal">
+                    <h2 class="section-title">Investor Relations</h2>
+                    <p style="max-width: 600px; margin:0 auto;">For institutional investors and shareholding concerns, reach out directly to our financial division.</p>
+                    <p class="text-accent mt-4" style="font-size:1.2rem;">invest@nextgentv.com</p>
+                </div>
+            </section>
+
+            <!-- 7. Legal & Compliance -->
+            <section class="section-padding bg-darker">
+                <div class="container flex-row reveal">
+                    <div style="flex:1;">
+                        <h2 class="section-title">Legal & Compliance</h2>
+                        <p>If you have questions regarding DMCA takedown requests, privacy policy, or GDPR data requests.</p>
+                    </div>
+                    <div class="glass-card" style="flex:1;">
+                        <h3 class="text-error">Direct Legal Desk</h3>
+                        <p>legal@stackly.com</p>
+<a href="404.html" class="btn btn-outline btn-block mt-4">Submit DMCA Request</a>
+                    </div>
+                </div>
+            </section>
+
+          
+
+            <!-- 9. Troubleshooting FAQ -->
+            <section class="section-padding bg-darker">
+                <div class="container reveal">
+                    <h2 class="section-title">Quick Troubleshooting</h2>
+                    <div class="faq-accordion mt-4">
+                        <div class="faq-item glass-card"><button class="faq-question">Why is my stream buffering?</button><div class="faq-answer"><p>Check your local network connection. NextGen auto-scales quality based on bandwidth.</p></div></div>
+                        <div class="faq-item glass-card"><button class="faq-question">I forgot my password.</button><div class="faq-answer"><p>Click 'Forgot Password' on the login screen to receive a secure reset link.</p></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Partner with Us -->
+            <section class="section-padding" style="background: linear-gradient(45deg, rgba(157,78,221,0.2), transparent);">
+                <div class="container reveal text-center">
+                    <h2 class="neon-text glow-text" style="font-size:3rem;">Looking to Partner?</h2>
+                    <p style="font-size:1.2rem; margin:1rem auto; max-width:600px;">We run affiliate, OEM, and enterprise partnership programs.</p>
+                    <a href="services.html" class="btn btn-primary btn-lg">View Partner Solutions</a>
+                </div>
+            </section>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/stack logo.png " alt="img">
+                </a>
+                <p>Leading the way in global logistics and supply chain management with robust and tech-driven solutions.</p>
+                <div class="social-links">
+                    <a href="404.html"><i class="fa-brands fa-facebook-f"></i>X</a>
+                    <a href="404.html"><i class="fa-brands fa-twitter"></i>T</a>
+                    <a href="404.html"><i class="fa-brands fa-linkedin-in">I</i></a>
+                    <a href="404.html"><i class="fa-brands fa-instagram">F</i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="shows.html">NEWS & SHOWS</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                    <li><a href="login.html">LOGIN</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services.html"> LIVE NEWS</a></li>
+                    <li><a href="services.html">COMEDY</a></li>
+                    <li><a href="services.html">ACTION MOVIES</a></li>
+                    <li><a href="services.html">DAILY UPDATE</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for latest updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email address" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i>Sumbit</button>
+                </form>
+            </div>
+        </div>
+       
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

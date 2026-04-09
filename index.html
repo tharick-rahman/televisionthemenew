@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NextGen TV - Premium Television Streaming Platform">
+    <title>NextGen TV | Watch Unlimited Shows & Movies</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="global-loader" class="loader-overlay hidden">
+        <div class="loader-content">
+            <div class="ring-loader"></div>
+            <div class="neon-text loading-text">STACKLY</div>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo glow-text">
+                <img src="assets/images/stack logo.png " alt="img">
+            </a>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="shows.html" class="nav-link">Shows</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-outline nav-btn" id="login-nav-btn">Log In</a>
+                <a href="signup.html" class="btn btn-primary nav-btn" id="signup-nav-btn">Sign Up</a>
+               
+            </div>
+        </div>
+    </nav>
+
+    <main id="app-content">
+        <section class="page-view active-view">
+            <!-- 1. Hero -->
+           <header class="section-hero">
+    <!-- Background Image -->
+    <img src="assets/images/onre.webp" class="hero-bg" alt="TV Background">
+
+    <!-- Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Content -->
+    <div class="hero-content reveal">
+        <h1 class="hero-title">Beyond <span>Television.</span></h1>
+        <p class="hero-subtitle">Stream premium content instantly. Anywhere. Anytime.</p>
+        <div class="hero-buttons">
+            <a href="shows.html" class="btn btn-primary btn-lg">Start Watching</a>
+            <a href="contact.html" class="btn btn-glass btn-lg">View Plans</a>
+        </div>
+    </div>
+</header>
+
+            <!-- 2. Featured Slider -->
+            <section class="section-padding" id="featured">
+                <div class="container reveal">
+                    <h2 class="section-title">Featured Highlights</h2>
+                    <div class="slider-container" id="featured-slider">
+                        <div class="slider-wrapper"></div>
+                        <button class="slider-btn prev-btn" aria-label="Previous">&lsaquo;</button>
+                        <button class="slider-btn next-btn" aria-label="Next">&rsaquo;</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Trending -->
+            <section class="section-padding overflow-section" id="trending">
+                <div class="container reveal">
+                    <h2 class="section-title">Trending Now <span class="badge neon-badge">HOT</span></h2>
+                    <div class="horizontal-scroll" id="trending-scroll"></div>
+                </div>
+            </section>
+
+            <!-- 4. Categories -->
+            <section class="section-padding bg-darker" id="categories">
+                <div class="container reveal">
+                    <h2 class="section-title">Browse By Category</h2>
+                    <div class="grid categories-grid">
+                        <div class="category-card" data-cat="Action"><h3>Action</h3></div>
+                        <div class="category-card" data-cat="Drama"><h3>Drama</h3></div>
+                        <div class="category-card" data-cat="Sci-Fi"><h3>Sci-Fi</h3></div>
+                        <div class="category-card" data-cat="Comedy"><h3>Comedy</h3></div>
+                        <div class="category-card" data-cat="Horror"><h3>Horror</h3></div>
+                        <div class="category-card" data-cat="Romance"><h3>Romance</h3></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. Live TV -->
+            <section class="section-padding" id="live-tv">
+                <div class="container flex-row align-center reveal">
+                    <div class="text-content">
+                        <h2 class="section-title">Live TV & Sports</h2>
+                        <p>Don't miss a second of your favorite live events. High-definition streaming with zero lag.</p>
+                        <a href="shows.html" class="btn btn-outline">Watch Live Now</a>
+                    </div>
+                    <div class="media-content glass-card live-tv-mockup">
+                        <div class="screen"><span class="live-indicator">LIVE</span><img src="assets/images/twoo.webp" alt="Live Event" class="mockup-img"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 6. Continue Watching -->
+            <section class="section-padding" id="continue-watching">
+                <div class="container reveal">
+                    <h2 class="section-title">Continue Watching</h2>
+                    <div class="grid cw-grid" id="cw-list"></div>
+                </div>
+            </section>
+
+            <!-- 7. Top Picks -->
+            <section class="section-padding bg-darker" id="top-picks">
+                <div class="container reveal">
+                    <h2 class="section-title">Top Picks For You</h2>
+                    <div class="grid shows-grid" id="picks-list"></div>
+                </div>
+            </section>
+
+            <!-- 8. Upcoming -->
+            <section class="section-padding" id="upcoming">
+                <div class="container reveal">
+                    <h2 class="section-title">Upcoming Releases</h2>
+                    <div class="upcoming-timeline">
+                        <div class="timeline-item"><div class="date glass-badge">Oct 12</div><div class="info glass-card"><h3>The Quantum Enigma</h3><p>Sci-Fi Thriller</p></div></div>
+                        <div class="timeline-item"><div class="date glass-badge">Oct 25</div><div class="info glass-card"><h3>City of Shadows Season 2</h3><p>Crime / Drama</p></div></div>
+                        <div class="timeline-item"><div class="date glass-badge">Nov 05</div><div class="info glass-card"><h3>Laugh Factory Live</h3><p>Comedy Special</p></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 9. Testimonials -->
+            <section class="section-padding bg-darker" id="testimonials">
+                <div class="container reveal">
+                    <h2 class="section-title">What Our Viewers Say</h2>
+                    <div class="grid testimonial-grid">
+                        <div class="glass-card testimonial"><p class="quote">"The 4K streaming quality is unreal. No buffering whatsoever."</p><h4 class="author">- Jane Doe</h4></div>
+                        <div class="glass-card testimonial"><p class="quote">"Best UI I have ever seen. Dark mode with neon hits different."</p><h4 class="author">- John Smith</h4></div>
+                        <div class="glass-card testimonial"><p class="quote">"Switched from Netflix to NextGen. The exclusive shows are amazing."</p><h4 class="author">- Sarah L.</h4></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 10. Features -->
+            <section class="section-padding" id="features">
+                <div class="container reveal">
+                    <h2 class="section-title">Why Choose NextGen?</h2>
+                    <div class="grid feature-grid">
+                        <div class="feature-item glass-card"><div class="icon-neon">&#x26A1;</div><h3>Ultra HD 4K Plus</h3><p>Crystal clear displays that pop right out of the screen.</p></div>
+                        <div class="feature-item glass-card"><div class="icon-neon">&#x1F4F1;</div><h3>Multi-Device Sink</h3><p>Start on your TV, finish on your phone. Perfect sync.</p></div>
+                        <div class="feature-item glass-card"><div class="icon-neon">&#x1F4E6;</div><h3>Offline Downloads</h3><p>Taking a flight? Save it and watch anywhere safely.</p></div>
+                        <div class="feature-item glass-card"><div class="icon-neon">&#x1F46A;</div><h3>Family Profiles</h3><p>Create up to 5 profiles per account with kid-safe modes.</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 11. Subscription Plans -->
+            <section class="section-padding bg-darker" id="pricing">
+                <div class="container reveal">
+                    <h2 class="section-title text-center">Transparent Pricing</h2>
+                    <div class="grid pricing-grid">
+                        <div class="glass-card pricing-card"><h3>Basic</h3><div class="price"><span>$</span>8.99<span>/mo</span></div><ul><li>HD Streaming</li><li>1 Device at a time</li><li>Ads Included</li></ul><a href="signup.html" class="btn btn-outline btn-block">Choose Basic</a></div>
+                        <div class="glass-card pricing-card featured-plan"><div class="plan-badge">Most Popular</div><h3>Standard</h3><div class="price"><span>$</span>14.99<span>/mo</span></div><ul><li>4K Streaming</li><li>3 Devices at once</li><li>No Ads</li></ul><a href="signup.html" class="btn btn-primary btn-block">Choose Standard</a></div>
+                        <div class="glass-card pricing-card"><h3>Premium</h3><div class="price"><span>$</span>19.99<span>/mo</span></div><ul><li>8K + HDR</li><li>Unlimited Devices</li><li>Offline Downloads</li></ul><a href="signup.html" class="btn btn-outline btn-block">Choose Premium</a></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 12. FAQ -->
+            <section class="section-padding" id="faq">
+                <div class="container reveal">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <div class="faq-accordion">
+                        <div class="faq-item glass-card"><button class="faq-question">What platforms is NextGen TV supported on?</button><div class="faq-answer"><p>We currently cover Smart TVs, Playstation, Xbox, Apple TV, iOS, and Android devices.</p></div></div>
+                        <div class="faq-item glass-card"><button class="faq-question">Can I cancel anytime?</button><div class="faq-answer"><p>Absolutely. No hidden fees or contracts. Cancel your plan at any time through your dashboard.</p></div></div>
+                        <div class="faq-item glass-card"><button class="faq-question">Is the original content updated regularly?</button><div class="faq-answer"><p>Yes, we add new original movies, shows, and documentaries every single week!</p></div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 13. Newsletter -->
+            <section class="section-padding bg-accent-overlay" id="download-app">
+                <div class="container flex-row align-center reveal">
+                    <div class="text-content">
+                        <h2>Take Us With You</h2>
+                        <p>Download our mobile app to download movies and watch them anytime, anywhere.</p>
+                        <form class="newsletter-form glass-card" id="newsletter-form">
+                            <input type="email" placeholder="Enter your email to get a link" required>
+                            <button type="submit" class="btn btn-primary">Send Link</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo">
+                    <img src="assets/images/stack logo.png " alt="img">
+                </a>
+                <p>Leading the way in global logistics and supply chain management with robust and tech-driven solutions.</p>
+                <div class="social-links">
+                    <a href="404.html"><i class="fa-brands fa-facebook-f"></i>X</a>
+                    <a href="404.html"><i class="fa-brands fa-twitter"></i>T</a>
+                    <a href="404.html"><i class="fa-brands fa-linkedin-in">I</i></a>
+                    <a href="404.html"><i class="fa-brands fa-instagram">F</i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">ABOUT US</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="shows.html">NEWS & SHOWS</a></li>
+                    <li><a href="contact.html">CONTACT US</a></li>
+                    <li><a href="login.html">LOGIN</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="services.html"> LIVE NEWS</a></li>
+                    <li><a href="services.html">COMEDY</a></li>
+                    <li><a href="services.html">ACTION MOVIES</a></li>
+                    <li><a href="services.html">DAILY UPDATE</a></li>
+                </ul>
+            </div>
+            <div class="footer-col newsletter-col">
+                <h3>Newsletter</h3>
+                <p>Subscribe to our newsletter for latest updates.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your Email address" required>
+                    <button type="submit"><i class="fa-solid fa-paper-plane"></i>Sumbit</button>
+                </form>
+            </div>
+        </div>
+       
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

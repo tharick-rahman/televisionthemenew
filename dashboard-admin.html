@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | NextGen TV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="global-loader" class="loader-overlay hidden"><div class="loader-content"><div class="ring-loader"></div></div></div>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo glow-text">
+                <img src="assets/images/stack logo.png " alt="img">
+            </a>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+            
+            <div class="nav-actions">
+                <div class="profile-menu" id="user-profile-menu">
+                    <div class="avatar">A</div>
+                    
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main id="app-content">
+        <section class="page-view active-view bg-darker">
+            <div class="dashboard-layout">
+                <aside class="dashboard-sidebar glass-card">
+                    <h3>Admin Panel</h3>
+                    <ul class="dash-menu">
+                        <li><a href="404.html" class="active">Overview</a></li>
+                        <li><a href="404.html">Manage Users</a></li>
+                        <li><a href="404.html">Manage Shows</a></li>
+                        <li><a href="404.html">Settings</a></li>
+                    </ul>
+<a href="index.html" class="btn btn-outline">Logout</a>
+                </aside>
+                <div class="dashboard-main">
+                    <h2>Platform Overview</h2>
+                    <div class="grid dash-stats">
+                        <div class="glass-card stat-card"><h4>Total Users</h4><div class="stat-num neon-text text-accent">1,204,500</div></div>
+                        <div class="glass-card stat-card"><h4>Active Streams</h4><div class="stat-num neon-text text-accent">85,291</div></div>
+                        <div class="glass-card stat-card"><h4>Total Revenue</h4><div class="stat-num neon-text text-accent">$8.5M</div></div>
+                    </div>
+                    <div class="glass-card mt-4 table-container">
+                        <h3>Recent Signups</h3>
+                        <table class="dash-table">
+                            <thead><tr><th>User</th><th>Email</th><th>Date</th></tr></thead>
+                            <tbody>
+                                <tr><td>Mark Y.</td><td>mark@test.com</td><td>Today</td></tr>
+                                <tr><td>Sara K.</td><td>sara@test.com</td><td>Today</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

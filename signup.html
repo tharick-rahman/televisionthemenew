@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | NextGen TV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="global-loader" class="loader-overlay hidden">
+        <div class="loader-content"><div class="ring-loader"></div><div class="neon-text loading-text">NEXTGEN</div></div>
+    </div>
+    <nav class="navbar" id="navbar"><div class="nav-container"><a href="index.html" class="nav-logo glow-text">NEXT<span class="text-accent">GEN</span></a><div class="hamburger" id="hamburger"><span></span><span></span><span></span></div><ul class="nav-menu" id="nav-menu"><li><a href="index.html" class="nav-link">Home</a></li></ul><div class="nav-actions"><a href="login.html" class="btn btn-outline nav-btn" id="login-nav-btn">Log In</a><a href="signup.html" class="btn btn-primary nav-btn" id="signup-nav-btn">Sign Up</a><div class="profile-menu hidden" id="user-profile-menu"><div class="avatar">U</div><div class="dropdown"><a href="dashboard-user.html" id="dash-link-user">Dashboard</a><a href="dashboard-admin.html" id="dash-link-admin" style="display:none;">Admin</a><a href="#" id="logout-btn">Logout</a></div></div></div></div></nav>
+
+    <main id="app-content">
+        <section class="page-view active-view flex-center min-h-screen">
+            <div class="auth-box glass-card reveal">
+                <h2 class="text-center neon-text">Create Account</h2>
+                <form id="signup-form">
+                    <div class="form-group"><label>Full Name</label><input type="text" id="reg-name" required></div>
+                    <div class="form-group"><label>Email Address</label><input type="email" id="reg-email" required></div>
+                    <div class="form-group"><label>Password</label><input type="password" id="reg-pass" required></div>
+                    <div class="form-group"><label>Confirm Password</label><input type="password" id="reg-pass-confirm" required></div>
+                    <span id="signup-error" class="error-msg"></span>
+                    <button type="submit" class="btn btn-primary btn-block mt-4">Create Account</button>
+                    <p class="text-center mt-4">Already have an account? <a href="login.html" class="text-accent">Log In</a></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

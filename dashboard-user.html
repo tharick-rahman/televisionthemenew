@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard | NextGen TV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="global-loader" class="loader-overlay hidden"><div class="loader-content"><div class="ring-loader"></div></div></div>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo glow-text">
+                <img src="assets/images/stack logo.png " alt="img"></a>
+            <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+          
+            <div class="nav-actions">
+                <div class="profile-menu" id="user-profile-menu">
+                    <div class="avatar">U</div>
+                    
+                </div>
+            </div>
+        </div>
+    </nav>
+    <main id="app-content">
+        <section class="page-view active-view bg-darker">
+            <div class="dashboard-layout">
+                <aside class="dashboard-sidebar glass-card">
+                    <h3>My Profile</h3>
+                    <ul class="dash-menu">
+                        <li><a href="404.html" class="active">Watchlist</a></li>
+                        <li><a href="404.html">History</a></li>
+                        <li><a href="404.html">Billing</a></li>
+                        <li><a href="404.html">Settings</a></li>
+                    </ul>
+                    <a href="index.html" class="btn btn-outline">Logout</a>
+                </aside>
+                <div class="dashboard-main">
+                    <h2>Welcome, <span id="dash-user-name">User</span></h2>
+                    <h3 class="mt-4">Next in queue</h3>
+                    <div class="grid shows-grid cw-grid sm" id="dash-watchlist"></div>
+                    <h3 class="mt-4">Recommended For You</h3>
+                    <div class="grid shows-grid" id="dash-recommend"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
